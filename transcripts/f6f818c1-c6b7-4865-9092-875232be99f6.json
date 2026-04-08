@@ -1,0 +1,5586 @@
+{
+    "text": "Foreign. And hello everyone. Today we are discussing about the advantages and disadvantages of artificial intelligence. We have all seen the headlines about AI, both the good and bad. Regardless of what you think of the risk of using AI, no one can dispute that it's here to stay. Businesses of all sizes have found great benefit from utilizing AI and consumer across the globe use it in their daily lives. But even people who are excited about AI can ask the question what exactly are the advantages and disadvantages using it? In this we'll discuss the major benefits and and drawbacks of adopting AI both in everyday life and in businesses. We will talk through some use case for AI to give you an idea of how AI can help in your life. So what is artificial intelligence? Artificial intelligence is a branch of computer science dedicated to creating computers and programs that can replicate human thinking. Semi programs can learn from their past by analyzing complex set of data and improve their performance without the help of humans to refine the programming. As AI has boomed in recent years, it's become commonplace in both businesses and everyday life. People use AI every day to make their life easier interacting with AI power virtual assistant or programs. Companies use AI, streamline their production processes, project gain and losses and predict when maintenance will have to occur. So what are the advantages of AI? Everyone knows that AI give businesses an age. The append State of AI report for 2021 says that all businesses have a critical need to adapt AI and ML in their model or risk being left behind. Companies increasingly utilize AI to streamline their internal processes as well as some customer facing processes and applications. Implementing AI can help your business achieve in results its results faster and with more precision. Eliminate human error Analyst the first major disadvantages of implementing AI is that it decreases human human error as well as risks to human to err is human. Alexander Pop Enlightenment Poet Everyone makes mistake on occasion. That's not always a bad thing. But when it comes to producing consistent result, it certainly can be. Using AI, particularly AI agent to complete tasks, especially repetitive ones, can prevent human errors from planting on otherwise perfectly useful product or services. Similarly, using AI to complete particularly different difficult or dangerous tasks can help prevent the risk of injury or harm to human. An example of AI taking risk in place of humans would be robots being used in areas with high radiations. Humans can get seriously sick or die from radiation, but the robot would be unaffected and if a fatal error were to occur, the robot could be built again then 24, 7 availability AI programs are available at all times. Various human work 8 hours a day. Machines can work all through the day and night and AI powered chatbot can provide customer services even during off hours. This can help companies to produce more and provide a better customer experience than humans who provide alone unbiased decision making human disagree and allow their biases to leak through in their decision all the time. All human advices and even if we try and solve for them sometimes manage to sneak through the cracks then repetitive jobs, cost reduction, data acquisitions, analysis are all also these three advantages if we talk about disadvantages of artificial intelligence Costly Implementation the biggest and most obvious drawback of implementing AI is that its development can be extremely costly. Depending on what exactly you need AI to do, the cost changes. One estimate says that the cost for a fully eliminated AI solution for most businesses range from $20000 to well in the millions. The cost balances out later on down the line once the AI is fully implemented and can help streamline the workflow. But the upfront cost can be intimidating if not prohibitive. Then we have a degradation. This may not be as obvious of a downside as the one cited above, but machines generally degrade over time. For example, if AI is installed into a machine on an assembly line, eventually the part of the machine will start to wear and unless the AI has a self preparing function, it will eventually break. Likewise, the AI itself can become outdated if not trained to learn and regularly evaluated by human data scientists. The model and training data used to create the AI will eventually be old and outdated. We think that the AI trained will also be unless you train on program to learn and grow on its own. Third, no improvement with experience. Four Produce jobs for humans and many thanks everyone.",
+    "language": null,
+    "confidence": 0.95008445,
+    "words": [
+        {
+            "text": "Foreign.",
+            "start": 25690,
+            "end": 25930,
+            "confidence": 0.69384766,
+            "speaker": null
+        },
+        {
+            "text": "And",
+            "start": 31850,
+            "end": 32130,
+            "confidence": 0.84375,
+            "speaker": null
+        },
+        {
+            "text": "hello",
+            "start": 32130,
+            "end": 32410,
+            "confidence": 0.97875977,
+            "speaker": null
+        },
+        {
+            "text": "everyone.",
+            "start": 32410,
+            "end": 32730,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "Today",
+            "start": 34650,
+            "end": 35010,
+            "confidence": 0.74316406,
+            "speaker": null
+        },
+        {
+            "text": "we",
+            "start": 35010,
+            "end": 35250,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "are",
+            "start": 35250,
+            "end": 35370,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "discussing",
+            "start": 35370,
+            "end": 35810,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "about",
+            "start": 35810,
+            "end": 36090,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 36170,
+            "end": 36570,
+            "confidence": 0.9946289,
+            "speaker": null
+        },
+        {
+            "text": "advantages",
+            "start": 37210,
+            "end": 37970,
+            "confidence": 0.99869794,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 37970,
+            "end": 38330,
+            "confidence": 0.8808594,
+            "speaker": null
+        },
+        {
+            "text": "disadvantages",
+            "start": 38330,
+            "end": 39290,
+            "confidence": 0.9050781,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 39290,
+            "end": 39610,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "artificial",
+            "start": 39610,
+            "end": 40330,
+            "confidence": 0.9998372,
+            "speaker": null
+        },
+        {
+            "text": "intelligence.",
+            "start": 40330,
+            "end": 41130,
+            "confidence": 0.78100586,
+            "speaker": null
+        },
+        {
+            "text": "We",
+            "start": 41930,
+            "end": 42210,
+            "confidence": 0.9897461,
+            "speaker": null
+        },
+        {
+            "text": "have",
+            "start": 42210,
+            "end": 42410,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "all",
+            "start": 42410,
+            "end": 42690,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "seen",
+            "start": 42690,
+            "end": 42930,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 42930,
+            "end": 43090,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "headlines",
+            "start": 43090,
+            "end": 43650,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "about",
+            "start": 43650,
+            "end": 43890,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "AI,",
+            "start": 43890,
+            "end": 44490,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "both",
+            "start": 44650,
+            "end": 45010,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 45010,
+            "end": 45290,
+            "confidence": 0.9736328,
+            "speaker": null
+        },
+        {
+            "text": "good",
+            "start": 45290,
+            "end": 45570,
+            "confidence": 0.9921875,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 45570,
+            "end": 45850,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "bad.",
+            "start": 45850,
+            "end": 46170,
+            "confidence": 0.86572266,
+            "speaker": null
+        },
+        {
+            "text": "Regardless",
+            "start": 46890,
+            "end": 47530,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 47530,
+            "end": 47730,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "what",
+            "start": 47730,
+            "end": 47970,
+            "confidence": 0.9819336,
+            "speaker": null
+        },
+        {
+            "text": "you",
+            "start": 47970,
+            "end": 48210,
+            "confidence": 0.7519531,
+            "speaker": null
+        },
+        {
+            "text": "think",
+            "start": 48210,
+            "end": 48450,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 48450,
+            "end": 48690,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 48690,
+            "end": 48850,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "risk",
+            "start": 48850,
+            "end": 49090,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 49090,
+            "end": 49330,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "using",
+            "start": 49330,
+            "end": 49610,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "AI,",
+            "start": 49610,
+            "end": 50170,
+            "confidence": 0.8972168,
+            "speaker": null
+        },
+        {
+            "text": "no",
+            "start": 50490,
+            "end": 50770,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "one",
+            "start": 50770,
+            "end": 50970,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 50970,
+            "end": 51170,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "dispute",
+            "start": 51170,
+            "end": 51770,
+            "confidence": 0.984375,
+            "speaker": null
+        },
+        {
+            "text": "that",
+            "start": 51950,
+            "end": 52110,
+            "confidence": 0.9951172,
+            "speaker": null
+        },
+        {
+            "text": "it's",
+            "start": 52110,
+            "end": 52470,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "here",
+            "start": 52470,
+            "end": 52670,
+            "confidence": 0.9926758,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 52670,
+            "end": 52870,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "stay.",
+            "start": 52870,
+            "end": 53150,
+            "confidence": 0.8935547,
+            "speaker": null
+        },
+        {
+            "text": "Businesses",
+            "start": 54350,
+            "end": 55030,
+            "confidence": 0.9987793,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 55030,
+            "end": 55310,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "all",
+            "start": 55310,
+            "end": 55550,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "sizes",
+            "start": 55550,
+            "end": 56190,
+            "confidence": 0.9991862,
+            "speaker": null
+        },
+        {
+            "text": "have",
+            "start": 56510,
+            "end": 56870,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "found",
+            "start": 56870,
+            "end": 57230,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "great",
+            "start": 57230,
+            "end": 57630,
+            "confidence": 0.9916992,
+            "speaker": null
+        },
+        {
+            "text": "benefit",
+            "start": 57630,
+            "end": 58430,
+            "confidence": 0.99438477,
+            "speaker": null
+        },
+        {
+            "text": "from",
+            "start": 58590,
+            "end": 58910,
+            "confidence": 0.96777344,
+            "speaker": null
+        },
+        {
+            "text": "utilizing",
+            "start": 58910,
+            "end": 59710,
+            "confidence": 0.9642334,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 59710,
+            "end": 60270,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 60430,
+            "end": 60790,
+            "confidence": 0.99316406,
+            "speaker": null
+        },
+        {
+            "text": "consumer",
+            "start": 60790,
+            "end": 61470,
+            "confidence": 0.96875,
+            "speaker": null
+        },
+        {
+            "text": "across",
+            "start": 61470,
+            "end": 61870,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 61870,
+            "end": 62150,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "globe",
+            "start": 62150,
+            "end": 62590,
+            "confidence": 0.99438477,
+            "speaker": null
+        },
+        {
+            "text": "use",
+            "start": 62910,
+            "end": 63230,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "it",
+            "start": 63230,
+            "end": 63430,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 63430,
+            "end": 63590,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "their",
+            "start": 63590,
+            "end": 63830,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "daily",
+            "start": 63830,
+            "end": 64190,
+            "confidence": 0.9992676,
+            "speaker": null
+        },
+        {
+            "text": "lives.",
+            "start": 64190,
+            "end": 64510,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "But",
+            "start": 65230,
+            "end": 65510,
+            "confidence": 0.98535156,
+            "speaker": null
+        },
+        {
+            "text": "even",
+            "start": 65510,
+            "end": 65790,
+            "confidence": 0.9951172,
+            "speaker": null
+        },
+        {
+            "text": "people",
+            "start": 65790,
+            "end": 66150,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "who",
+            "start": 66150,
+            "end": 66390,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "are",
+            "start": 66390,
+            "end": 66590,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "excited",
+            "start": 66590,
+            "end": 67150,
+            "confidence": 0.99975586,
+            "speaker": null
+        },
+        {
+            "text": "about",
+            "start": 67150,
+            "end": 67550,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 67550,
+            "end": 68110,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 68110,
+            "end": 68430,
+            "confidence": 0.96728516,
+            "speaker": null
+        },
+        {
+            "text": "ask",
+            "start": 68510,
+            "end": 68870,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 68870,
+            "end": 69150,
+            "confidence": 0.9921875,
+            "speaker": null
+        },
+        {
+            "text": "question",
+            "start": 69150,
+            "end": 69470,
+            "confidence": 0.98828125,
+            "speaker": null
+        },
+        {
+            "text": "what",
+            "start": 69550,
+            "end": 69910,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "exactly",
+            "start": 69910,
+            "end": 70630,
+            "confidence": 0.96695966,
+            "speaker": null
+        },
+        {
+            "text": "are",
+            "start": 70630,
+            "end": 70870,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 70870,
+            "end": 71030,
+            "confidence": 0.9902344,
+            "speaker": null
+        },
+        {
+            "text": "advantages",
+            "start": 71030,
+            "end": 71710,
+            "confidence": 0.99820966,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 71710,
+            "end": 72070,
+            "confidence": 0.59228516,
+            "speaker": null
+        },
+        {
+            "text": "disadvantages",
+            "start": 72070,
+            "end": 73150,
+            "confidence": 0.86552733,
+            "speaker": null
+        },
+        {
+            "text": "using",
+            "start": 73150,
+            "end": 73550,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "it?",
+            "start": 73550,
+            "end": 73950,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "In",
+            "start": 74510,
+            "end": 74830,
+            "confidence": 0.9633789,
+            "speaker": null
+        },
+        {
+            "text": "this",
+            "start": 74830,
+            "end": 75150,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "we'll",
+            "start": 75310,
+            "end": 75750,
+            "confidence": 0.90152997,
+            "speaker": null
+        },
+        {
+            "text": "discuss",
+            "start": 75750,
+            "end": 76030,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 76110,
+            "end": 76470,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "major",
+            "start": 76470,
+            "end": 76790,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "benefits",
+            "start": 76790,
+            "end": 77350,
+            "confidence": 0.9897461,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 77350,
+            "end": 77560,
+            "confidence": 0.5722656,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 77630,
+            "end": 77790,
+            "confidence": 0.9814453,
+            "speaker": null
+        },
+        {
+            "text": "drawbacks",
+            "start": 77790,
+            "end": 78390,
+            "confidence": 0.99541014,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 78390,
+            "end": 78590,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "adopting",
+            "start": 78590,
+            "end": 79110,
+            "confidence": 0.984375,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 79110,
+            "end": 79710,
+            "confidence": 0.99731445,
+            "speaker": null
+        },
+        {
+            "text": "both",
+            "start": 79950,
+            "end": 80230,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 80230,
+            "end": 80430,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "everyday",
+            "start": 80430,
+            "end": 80910,
+            "confidence": 0.99731445,
+            "speaker": null
+        },
+        {
+            "text": "life",
+            "start": 80910,
+            "end": 81190,
+            "confidence": 0.9946289,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 81190,
+            "end": 81550,
+            "confidence": 0.5620117,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 81550,
+            "end": 81830,
+            "confidence": 0.97314453,
+            "speaker": null
+        },
+        {
+            "text": "businesses.",
+            "start": 81830,
+            "end": 82590,
+            "confidence": 0.94555664,
+            "speaker": null
+        },
+        {
+            "text": "We",
+            "start": 83150,
+            "end": 83430,
+            "confidence": 0.99609375,
+            "speaker": null
+        },
+        {
+            "text": "will",
+            "start": 83430,
+            "end": 83630,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "talk",
+            "start": 83630,
+            "end": 83950,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "through",
+            "start": 84030,
+            "end": 84390,
+            "confidence": 0.98779297,
+            "speaker": null
+        },
+        {
+            "text": "some",
+            "start": 84390,
+            "end": 84750,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "use",
+            "start": 84750,
+            "end": 85070,
+            "confidence": 0.98779297,
+            "speaker": null
+        },
+        {
+            "text": "case",
+            "start": 85070,
+            "end": 85390,
+            "confidence": 0.86621094,
+            "speaker": null
+        },
+        {
+            "text": "for",
+            "start": 85390,
+            "end": 85710,
+            "confidence": 0.9897461,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 85710,
+            "end": 86190,
+            "confidence": 0.99609375,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 86430,
+            "end": 86710,
+            "confidence": 0.99316406,
+            "speaker": null
+        },
+        {
+            "text": "give",
+            "start": 86710,
+            "end": 86910,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "you",
+            "start": 86910,
+            "end": 87110,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "an",
+            "start": 87110,
+            "end": 87310,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "idea",
+            "start": 87310,
+            "end": 87630,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 87630,
+            "end": 87870,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "how",
+            "start": 87870,
+            "end": 88190,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 88190,
+            "end": 88670,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 88670,
+            "end": 88910,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "help",
+            "start": 88910,
+            "end": 89190,
+            "confidence": 0.99072266,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 89190,
+            "end": 89430,
+            "confidence": 0.92822266,
+            "speaker": null
+        },
+        {
+            "text": "your",
+            "start": 89430,
+            "end": 89590,
+            "confidence": 0.9819336,
+            "speaker": null
+        },
+        {
+            "text": "life.",
+            "start": 89590,
+            "end": 89870,
+            "confidence": 0.81347656,
+            "speaker": null
+        },
+        {
+            "text": "So",
+            "start": 99310,
+            "end": 99590,
+            "confidence": 0.9873047,
+            "speaker": null
+        },
+        {
+            "text": "what",
+            "start": 99590,
+            "end": 99790,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "is",
+            "start": 99790,
+            "end": 100030,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "artificial",
+            "start": 100030,
+            "end": 100630,
+            "confidence": 0.99625653,
+            "speaker": null
+        },
+        {
+            "text": "intelligence?",
+            "start": 100630,
+            "end": 101310,
+            "confidence": 0.95874023,
+            "speaker": null
+        },
+        {
+            "text": "Artificial",
+            "start": 102270,
+            "end": 102950,
+            "confidence": 0.9983724,
+            "speaker": null
+        },
+        {
+            "text": "intelligence",
+            "start": 102950,
+            "end": 103510,
+            "confidence": 0.8979492,
+            "speaker": null
+        },
+        {
+            "text": "is",
+            "start": 103510,
+            "end": 103670,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 103670,
+            "end": 103790,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "branch",
+            "start": 103790,
+            "end": 104070,
+            "confidence": 0.8805339,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 104070,
+            "end": 104270,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "computer",
+            "start": 104270,
+            "end": 104710,
+            "confidence": 0.9996745,
+            "speaker": null
+        },
+        {
+            "text": "science",
+            "start": 104710,
+            "end": 105110,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "dedicated",
+            "start": 105110,
+            "end": 105710,
+            "confidence": 0.99890137,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 105710,
+            "end": 105950,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "creating",
+            "start": 105950,
+            "end": 106910,
+            "confidence": 0.9604492,
+            "speaker": null
+        },
+        {
+            "text": "computers",
+            "start": 107150,
+            "end": 107950,
+            "confidence": 0.9974365,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 108350,
+            "end": 108670,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "programs",
+            "start": 108670,
+            "end": 109390,
+            "confidence": 0.9914551,
+            "speaker": null
+        },
+        {
+            "text": "that",
+            "start": 109530,
+            "end": 109690,
+            "confidence": 0.51416016,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 109690,
+            "end": 109890,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "replicate",
+            "start": 109890,
+            "end": 110490,
+            "confidence": 0.9973958,
+            "speaker": null
+        },
+        {
+            "text": "human",
+            "start": 110490,
+            "end": 110810,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "thinking.",
+            "start": 110810,
+            "end": 111450,
+            "confidence": 0.9953613,
+            "speaker": null
+        },
+        {
+            "text": "Semi",
+            "start": 111690,
+            "end": 112250,
+            "confidence": 0.72835284,
+            "speaker": null
+        },
+        {
+            "text": "programs",
+            "start": 112250,
+            "end": 112970,
+            "confidence": 0.9909668,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 112970,
+            "end": 113210,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "learn",
+            "start": 113210,
+            "end": 113530,
+            "confidence": 0.9992676,
+            "speaker": null
+        },
+        {
+            "text": "from",
+            "start": 113530,
+            "end": 113730,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "their",
+            "start": 113730,
+            "end": 113970,
+            "confidence": 0.91503906,
+            "speaker": null
+        },
+        {
+            "text": "past",
+            "start": 113970,
+            "end": 114330,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "by",
+            "start": 114410,
+            "end": 114730,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "analyzing",
+            "start": 114730,
+            "end": 115450,
+            "confidence": 0.9991455,
+            "speaker": null
+        },
+        {
+            "text": "complex",
+            "start": 115450,
+            "end": 116010,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "set",
+            "start": 116010,
+            "end": 116250,
+            "confidence": 0.9916992,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 116250,
+            "end": 116450,
+            "confidence": 0.9946289,
+            "speaker": null
+        },
+        {
+            "text": "data",
+            "start": 116450,
+            "end": 116730,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 117370,
+            "end": 117690,
+            "confidence": 0.9946289,
+            "speaker": null
+        },
+        {
+            "text": "improve",
+            "start": 117690,
+            "end": 118010,
+            "confidence": 0.9921875,
+            "speaker": null
+        },
+        {
+            "text": "their",
+            "start": 118010,
+            "end": 118370,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "performance",
+            "start": 118370,
+            "end": 118730,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "without",
+            "start": 119050,
+            "end": 119450,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 119450,
+            "end": 119730,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "help",
+            "start": 119730,
+            "end": 119970,
+            "confidence": 0.87402344,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 119970,
+            "end": 120250,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "humans",
+            "start": 120250,
+            "end": 120890,
+            "confidence": 0.9992676,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 121050,
+            "end": 121330,
+            "confidence": 0.93652344,
+            "speaker": null
+        },
+        {
+            "text": "refine",
+            "start": 121330,
+            "end": 121810,
+            "confidence": 0.9716797,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 121810,
+            "end": 121970,
+            "confidence": 0.79785156,
+            "speaker": null
+        },
+        {
+            "text": "programming.",
+            "start": 121970,
+            "end": 122810,
+            "confidence": 0.9192708,
+            "speaker": null
+        },
+        {
+            "text": "As",
+            "start": 123210,
+            "end": 123570,
+            "confidence": 0.99121094,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 123570,
+            "end": 124010,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "has",
+            "start": 124010,
+            "end": 124290,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "boomed",
+            "start": 124290,
+            "end": 124730,
+            "confidence": 0.88964844,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 124730,
+            "end": 124850,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "recent",
+            "start": 124850,
+            "end": 125130,
+            "confidence": 0.8574219,
+            "speaker": null
+        },
+        {
+            "text": "years,",
+            "start": 125210,
+            "end": 125610,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "it's",
+            "start": 126090,
+            "end": 126570,
+            "confidence": 0.9736328,
+            "speaker": null
+        },
+        {
+            "text": "become",
+            "start": 126570,
+            "end": 126890,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "commonplace",
+            "start": 127050,
+            "end": 127970,
+            "confidence": 0.9486084,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 127970,
+            "end": 128250,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "both",
+            "start": 128250,
+            "end": 128530,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "businesses",
+            "start": 128530,
+            "end": 129210,
+            "confidence": 0.998291,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 129210,
+            "end": 129450,
+            "confidence": 0.57373047,
+            "speaker": null
+        },
+        {
+            "text": "everyday",
+            "start": 129450,
+            "end": 129930,
+            "confidence": 0.97387695,
+            "speaker": null
+        },
+        {
+            "text": "life.",
+            "start": 129930,
+            "end": 130250,
+            "confidence": 0.9321289,
+            "speaker": null
+        },
+        {
+            "text": "People",
+            "start": 131050,
+            "end": 131450,
+            "confidence": 0.9814453,
+            "speaker": null
+        },
+        {
+            "text": "use",
+            "start": 131530,
+            "end": 131930,
+            "confidence": 0.9916992,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 133370,
+            "end": 133810,
+            "confidence": 0.98779297,
+            "speaker": null
+        },
+        {
+            "text": "every",
+            "start": 133810,
+            "end": 134010,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "day",
+            "start": 134010,
+            "end": 134250,
+            "confidence": 0.9238281,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 134250,
+            "end": 134450,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "make",
+            "start": 134450,
+            "end": 134610,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "their",
+            "start": 134610,
+            "end": 134850,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "life",
+            "start": 134850,
+            "end": 135210,
+            "confidence": 0.98535156,
+            "speaker": null
+        },
+        {
+            "text": "easier",
+            "start": 135210,
+            "end": 135850,
+            "confidence": 0.99975586,
+            "speaker": null
+        },
+        {
+            "text": "interacting",
+            "start": 135930,
+            "end": 136570,
+            "confidence": 0.87076825,
+            "speaker": null
+        },
+        {
+            "text": "with",
+            "start": 136570,
+            "end": 136730,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 136730,
+            "end": 137130,
+            "confidence": 0.9938965,
+            "speaker": null
+        },
+        {
+            "text": "power",
+            "start": 137130,
+            "end": 137410,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "virtual",
+            "start": 137410,
+            "end": 137850,
+            "confidence": 0.8835449,
+            "speaker": null
+        },
+        {
+            "text": "assistant",
+            "start": 137850,
+            "end": 138450,
+            "confidence": 0.7060547,
+            "speaker": null
+        },
+        {
+            "text": "or",
+            "start": 138450,
+            "end": 138770,
+            "confidence": 0.7060547,
+            "speaker": null
+        },
+        {
+            "text": "programs.",
+            "start": 138770,
+            "end": 139530,
+            "confidence": 0.9921875,
+            "speaker": null
+        },
+        {
+            "text": "Companies",
+            "start": 139770,
+            "end": 140170,
+            "confidence": 0.984375,
+            "speaker": null
+        },
+        {
+            "text": "use",
+            "start": 140330,
+            "end": 140690,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "AI,",
+            "start": 140690,
+            "end": 141210,
+            "confidence": 0.9987793,
+            "speaker": null
+        },
+        {
+            "text": "streamline",
+            "start": 141430,
+            "end": 141790,
+            "confidence": 0.9814453,
+            "speaker": null
+        },
+        {
+            "text": "their",
+            "start": 141790,
+            "end": 141990,
+            "confidence": 0.32080078,
+            "speaker": null
+        },
+        {
+            "text": "production",
+            "start": 141990,
+            "end": 142470,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "processes,",
+            "start": 142470,
+            "end": 143150,
+            "confidence": 0.80737305,
+            "speaker": null
+        },
+        {
+            "text": "project",
+            "start": 143150,
+            "end": 143510,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "gain",
+            "start": 143590,
+            "end": 144070,
+            "confidence": 0.8688965,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 144070,
+            "end": 144270,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "losses",
+            "start": 144270,
+            "end": 144950,
+            "confidence": 0.8779297,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 145270,
+            "end": 145590,
+            "confidence": 0.5053711,
+            "speaker": null
+        },
+        {
+            "text": "predict",
+            "start": 145590,
+            "end": 145990,
+            "confidence": 0.8717448,
+            "speaker": null
+        },
+        {
+            "text": "when",
+            "start": 145990,
+            "end": 146230,
+            "confidence": 0.9790039,
+            "speaker": null
+        },
+        {
+            "text": "maintenance",
+            "start": 146230,
+            "end": 146790,
+            "confidence": 0.99576825,
+            "speaker": null
+        },
+        {
+            "text": "will",
+            "start": 146790,
+            "end": 147030,
+            "confidence": 0.9682617,
+            "speaker": null
+        },
+        {
+            "text": "have",
+            "start": 147030,
+            "end": 147230,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 147230,
+            "end": 147470,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "occur.",
+            "start": 147470,
+            "end": 148070,
+            "confidence": 0.99487305,
+            "speaker": null
+        },
+        {
+            "text": "So",
+            "start": 150150,
+            "end": 150550,
+            "confidence": 0.98876953,
+            "speaker": null
+        },
+        {
+            "text": "what",
+            "start": 150630,
+            "end": 150950,
+            "confidence": 0.92333984,
+            "speaker": null
+        },
+        {
+            "text": "are",
+            "start": 150950,
+            "end": 151150,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 151150,
+            "end": 151310,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "advantages",
+            "start": 151310,
+            "end": 151950,
+            "confidence": 0.9998372,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 151950,
+            "end": 152270,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "AI?",
+            "start": 152270,
+            "end": 152790,
+            "confidence": 0.99731445,
+            "speaker": null
+        },
+        {
+            "text": "Everyone",
+            "start": 152950,
+            "end": 153350,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "knows",
+            "start": 153350,
+            "end": 153870,
+            "confidence": 0.77563477,
+            "speaker": null
+        },
+        {
+            "text": "that",
+            "start": 153870,
+            "end": 154070,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 154070,
+            "end": 154470,
+            "confidence": 0.98828125,
+            "speaker": null
+        },
+        {
+            "text": "give",
+            "start": 154470,
+            "end": 154750,
+            "confidence": 0.5888672,
+            "speaker": null
+        },
+        {
+            "text": "businesses",
+            "start": 154750,
+            "end": 155430,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "an",
+            "start": 155510,
+            "end": 155830,
+            "confidence": 0.73339844,
+            "speaker": null
+        },
+        {
+            "text": "age.",
+            "start": 155830,
+            "end": 156150,
+            "confidence": 0.9824219,
+            "speaker": null
+        },
+        {
+            "text": "The",
+            "start": 156310,
+            "end": 156630,
+            "confidence": 0.9921875,
+            "speaker": null
+        },
+        {
+            "text": "append",
+            "start": 156630,
+            "end": 157070,
+            "confidence": 0.6837158,
+            "speaker": null
+        },
+        {
+            "text": "State",
+            "start": 157070,
+            "end": 157270,
+            "confidence": 0.98828125,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 157270,
+            "end": 157469,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 157469,
+            "end": 157790,
+            "confidence": 0.97216797,
+            "speaker": null
+        },
+        {
+            "text": "report",
+            "start": 157790,
+            "end": 158070,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "for",
+            "start": 158070,
+            "end": 158350,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "2021",
+            "start": 158350,
+            "end": 159270,
+            "confidence": 0.99544,
+            "speaker": null
+        },
+        {
+            "text": "says",
+            "start": 159590,
+            "end": 159990,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "that",
+            "start": 159990,
+            "end": 160310,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "all",
+            "start": 160310,
+            "end": 160590,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "businesses",
+            "start": 160590,
+            "end": 161190,
+            "confidence": 0.99975586,
+            "speaker": null
+        },
+        {
+            "text": "have",
+            "start": 161190,
+            "end": 161350,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 161350,
+            "end": 161470,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "critical",
+            "start": 161470,
+            "end": 161950,
+            "confidence": 0.9445801,
+            "speaker": null
+        },
+        {
+            "text": "need",
+            "start": 161950,
+            "end": 162310,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 162390,
+            "end": 162710,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "adapt",
+            "start": 162710,
+            "end": 163150,
+            "confidence": 0.88134766,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 163150,
+            "end": 163590,
+            "confidence": 0.99316406,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 163670,
+            "end": 163990,
+            "confidence": 0.6801758,
+            "speaker": null
+        },
+        {
+            "text": "ML",
+            "start": 163990,
+            "end": 164390,
+            "confidence": 0.9580078,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 164390,
+            "end": 164590,
+            "confidence": 0.9848633,
+            "speaker": null
+        },
+        {
+            "text": "their",
+            "start": 164590,
+            "end": 164790,
+            "confidence": 0.8979492,
+            "speaker": null
+        },
+        {
+            "text": "model",
+            "start": 164790,
+            "end": 165230,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "or",
+            "start": 165230,
+            "end": 165550,
+            "confidence": 0.55322266,
+            "speaker": null
+        },
+        {
+            "text": "risk",
+            "start": 165550,
+            "end": 165910,
+            "confidence": 0.90234375,
+            "speaker": null
+        },
+        {
+            "text": "being",
+            "start": 165910,
+            "end": 166310,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "left",
+            "start": 166310,
+            "end": 166670,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "behind.",
+            "start": 166670,
+            "end": 167030,
+            "confidence": 0.99609375,
+            "speaker": null
+        },
+        {
+            "text": "Companies",
+            "start": 167930,
+            "end": 168170,
+            "confidence": 0.94970703,
+            "speaker": null
+        },
+        {
+            "text": "increasingly",
+            "start": 168730,
+            "end": 169690,
+            "confidence": 0.9983724,
+            "speaker": null
+        },
+        {
+            "text": "utilize",
+            "start": 170090,
+            "end": 170690,
+            "confidence": 0.84977216,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 170690,
+            "end": 171130,
+            "confidence": 0.9897461,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 171130,
+            "end": 171330,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "streamline",
+            "start": 171330,
+            "end": 171850,
+            "confidence": 0.9916992,
+            "speaker": null
+        },
+        {
+            "text": "their",
+            "start": 171850,
+            "end": 172050,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "internal",
+            "start": 172050,
+            "end": 172490,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "processes",
+            "start": 172490,
+            "end": 173090,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "as",
+            "start": 173090,
+            "end": 173330,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "well",
+            "start": 173330,
+            "end": 173490,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "as",
+            "start": 173490,
+            "end": 173690,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "some",
+            "start": 173690,
+            "end": 173930,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "customer",
+            "start": 173930,
+            "end": 174370,
+            "confidence": 0.998291,
+            "speaker": null
+        },
+        {
+            "text": "facing",
+            "start": 174370,
+            "end": 174890,
+            "confidence": 0.9831543,
+            "speaker": null
+        },
+        {
+            "text": "processes",
+            "start": 174890,
+            "end": 175450,
+            "confidence": 0.99780273,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 175450,
+            "end": 175650,
+            "confidence": 0.6220703,
+            "speaker": null
+        },
+        {
+            "text": "applications.",
+            "start": 175650,
+            "end": 176330,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "Implementing",
+            "start": 177130,
+            "end": 177810,
+            "confidence": 0.8725586,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 177810,
+            "end": 178170,
+            "confidence": 0.9914551,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 178170,
+            "end": 178370,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "help",
+            "start": 178370,
+            "end": 178570,
+            "confidence": 0.99316406,
+            "speaker": null
+        },
+        {
+            "text": "your",
+            "start": 178570,
+            "end": 178770,
+            "confidence": 0.8574219,
+            "speaker": null
+        },
+        {
+            "text": "business",
+            "start": 178770,
+            "end": 179050,
+            "confidence": 0.98291016,
+            "speaker": null
+        },
+        {
+            "text": "achieve",
+            "start": 179130,
+            "end": 179570,
+            "confidence": 0.9840495,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 179570,
+            "end": 179770,
+            "confidence": 0.5942383,
+            "speaker": null
+        },
+        {
+            "text": "results",
+            "start": 179770,
+            "end": 180090,
+            "confidence": 0.94873047,
+            "speaker": null
+        },
+        {
+            "text": "its",
+            "start": 180570,
+            "end": 180890,
+            "confidence": 0.96972656,
+            "speaker": null
+        },
+        {
+            "text": "results",
+            "start": 180890,
+            "end": 181210,
+            "confidence": 0.99072266,
+            "speaker": null
+        },
+        {
+            "text": "faster",
+            "start": 181450,
+            "end": 181930,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 181930,
+            "end": 182330,
+            "confidence": 0.8652344,
+            "speaker": null
+        },
+        {
+            "text": "with",
+            "start": 182330,
+            "end": 182650,
+            "confidence": 0.95996094,
+            "speaker": null
+        },
+        {
+            "text": "more",
+            "start": 182650,
+            "end": 182850,
+            "confidence": 0.99365234,
+            "speaker": null
+        },
+        {
+            "text": "precision.",
+            "start": 182850,
+            "end": 183370,
+            "confidence": 0.96468097,
+            "speaker": null
+        },
+        {
+            "text": "Eliminate",
+            "start": 184490,
+            "end": 185370,
+            "confidence": 0.9893799,
+            "speaker": null
+        },
+        {
+            "text": "human",
+            "start": 185370,
+            "end": 185770,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "error",
+            "start": 185850,
+            "end": 186290,
+            "confidence": 0.88549805,
+            "speaker": null
+        },
+        {
+            "text": "Analyst",
+            "start": 186290,
+            "end": 186970,
+            "confidence": 0.59106445,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 187130,
+            "end": 187410,
+            "confidence": 0.97265625,
+            "speaker": null
+        },
+        {
+            "text": "first",
+            "start": 187410,
+            "end": 187690,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "major",
+            "start": 187690,
+            "end": 188090,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "disadvantages",
+            "start": 188250,
+            "end": 189210,
+            "confidence": 0.9339844,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 189610,
+            "end": 190010,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "implementing",
+            "start": 190010,
+            "end": 190730,
+            "confidence": 0.9926758,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 190730,
+            "end": 191170,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "is",
+            "start": 191170,
+            "end": 191530,
+            "confidence": 0.9926758,
+            "speaker": null
+        },
+        {
+            "text": "that",
+            "start": 192010,
+            "end": 192330,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "it",
+            "start": 192330,
+            "end": 192530,
+            "confidence": 0.99316406,
+            "speaker": null
+        },
+        {
+            "text": "decreases",
+            "start": 192530,
+            "end": 193010,
+            "confidence": 0.9746094,
+            "speaker": null
+        },
+        {
+            "text": "human",
+            "start": 193010,
+            "end": 193260,
+            "confidence": 0.9433594,
+            "speaker": null
+        },
+        {
+            "text": "human",
+            "start": 193410,
+            "end": 193610,
+            "confidence": 0.9873047,
+            "speaker": null
+        },
+        {
+            "text": "error",
+            "start": 193610,
+            "end": 194050,
+            "confidence": 0.89990234,
+            "speaker": null
+        },
+        {
+            "text": "as",
+            "start": 194050,
+            "end": 194330,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "well",
+            "start": 194330,
+            "end": 194490,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "as",
+            "start": 194490,
+            "end": 194690,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "risks",
+            "start": 194690,
+            "end": 195050,
+            "confidence": 0.7338867,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 195050,
+            "end": 195250,
+            "confidence": 0.9863281,
+            "speaker": null
+        },
+        {
+            "text": "human",
+            "start": 195250,
+            "end": 195570,
+            "confidence": 0.92333984,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 196210,
+            "end": 196570,
+            "confidence": 0.94384766,
+            "speaker": null
+        },
+        {
+            "text": "err",
+            "start": 196570,
+            "end": 197010,
+            "confidence": 0.9251302,
+            "speaker": null
+        },
+        {
+            "text": "is",
+            "start": 197010,
+            "end": 197290,
+            "confidence": 0.9428711,
+            "speaker": null
+        },
+        {
+            "text": "human.",
+            "start": 197290,
+            "end": 197650,
+            "confidence": 0.9658203,
+            "speaker": null
+        },
+        {
+            "text": "Alexander",
+            "start": 197730,
+            "end": 198490,
+            "confidence": 0.9579102,
+            "speaker": null
+        },
+        {
+            "text": "Pop",
+            "start": 198490,
+            "end": 198770,
+            "confidence": 0.93896484,
+            "speaker": null
+        },
+        {
+            "text": "Enlightenment",
+            "start": 198930,
+            "end": 199690,
+            "confidence": 0.9783203,
+            "speaker": null
+        },
+        {
+            "text": "Poet",
+            "start": 199690,
+            "end": 200210,
+            "confidence": 0.5769043,
+            "speaker": null
+        },
+        {
+            "text": "Everyone",
+            "start": 200690,
+            "end": 201090,
+            "confidence": 0.9580078,
+            "speaker": null
+        },
+        {
+            "text": "makes",
+            "start": 201250,
+            "end": 201650,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "mistake",
+            "start": 201730,
+            "end": 202330,
+            "confidence": 0.8925781,
+            "speaker": null
+        },
+        {
+            "text": "on",
+            "start": 202330,
+            "end": 202610,
+            "confidence": 0.98779297,
+            "speaker": null
+        },
+        {
+            "text": "occasion.",
+            "start": 202610,
+            "end": 203250,
+            "confidence": 0.99072266,
+            "speaker": null
+        },
+        {
+            "text": "That's",
+            "start": 203330,
+            "end": 203770,
+            "confidence": 0.9973958,
+            "speaker": null
+        },
+        {
+            "text": "not",
+            "start": 203770,
+            "end": 203930,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "always",
+            "start": 203930,
+            "end": 204130,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 204130,
+            "end": 204330,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "bad",
+            "start": 204330,
+            "end": 204530,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "thing.",
+            "start": 204530,
+            "end": 204770,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "But",
+            "start": 204770,
+            "end": 205010,
+            "confidence": 0.6513672,
+            "speaker": null
+        },
+        {
+            "text": "when",
+            "start": 205010,
+            "end": 205250,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "it",
+            "start": 205250,
+            "end": 205450,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "comes",
+            "start": 205450,
+            "end": 205650,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 205650,
+            "end": 205890,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "producing",
+            "start": 205890,
+            "end": 206450,
+            "confidence": 0.9998372,
+            "speaker": null
+        },
+        {
+            "text": "consistent",
+            "start": 206690,
+            "end": 207410,
+            "confidence": 0.99934894,
+            "speaker": null
+        },
+        {
+            "text": "result,",
+            "start": 207410,
+            "end": 207730,
+            "confidence": 0.91796875,
+            "speaker": null
+        },
+        {
+            "text": "it",
+            "start": 207890,
+            "end": 208210,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "certainly",
+            "start": 208210,
+            "end": 208770,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 208770,
+            "end": 209010,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "be.",
+            "start": 209010,
+            "end": 209330,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "Using",
+            "start": 209490,
+            "end": 209890,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "AI,",
+            "start": 210050,
+            "end": 210610,
+            "confidence": 0.9482422,
+            "speaker": null
+        },
+        {
+            "text": "particularly",
+            "start": 210610,
+            "end": 211650,
+            "confidence": 0.9958496,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 211970,
+            "end": 212450,
+            "confidence": 0.98876953,
+            "speaker": null
+        },
+        {
+            "text": "agent",
+            "start": 212450,
+            "end": 212890,
+            "confidence": 0.8333333,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 212890,
+            "end": 213090,
+            "confidence": 0.7973633,
+            "speaker": null
+        },
+        {
+            "text": "complete",
+            "start": 213090,
+            "end": 213530,
+            "confidence": 0.73168945,
+            "speaker": null
+        },
+        {
+            "text": "tasks,",
+            "start": 213530,
+            "end": 214090,
+            "confidence": 0.9326172,
+            "speaker": null
+        },
+        {
+            "text": "especially",
+            "start": 214090,
+            "end": 214450,
+            "confidence": 0.9604492,
+            "speaker": null
+        },
+        {
+            "text": "repetitive",
+            "start": 214530,
+            "end": 215330,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "ones,",
+            "start": 215330,
+            "end": 215890,
+            "confidence": 0.9812012,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 216050,
+            "end": 216450,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "prevent",
+            "start": 216450,
+            "end": 216890,
+            "confidence": 0.99975586,
+            "speaker": null
+        },
+        {
+            "text": "human",
+            "start": 216890,
+            "end": 217250,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "errors",
+            "start": 217330,
+            "end": 217890,
+            "confidence": 0.99208987,
+            "speaker": null
+        },
+        {
+            "text": "from",
+            "start": 217890,
+            "end": 218170,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "planting",
+            "start": 218170,
+            "end": 218730,
+            "confidence": 0.76904297,
+            "speaker": null
+        },
+        {
+            "text": "on",
+            "start": 218730,
+            "end": 219090,
+            "confidence": 0.9824219,
+            "speaker": null
+        },
+        {
+            "text": "otherwise",
+            "start": 219480,
+            "end": 219960,
+            "confidence": 0.99886066,
+            "speaker": null
+        },
+        {
+            "text": "perfectly",
+            "start": 219960,
+            "end": 220600,
+            "confidence": 0.899292,
+            "speaker": null
+        },
+        {
+            "text": "useful",
+            "start": 220600,
+            "end": 221000,
+            "confidence": 0.98950195,
+            "speaker": null
+        },
+        {
+            "text": "product",
+            "start": 221000,
+            "end": 221320,
+            "confidence": 0.96533203,
+            "speaker": null
+        },
+        {
+            "text": "or",
+            "start": 221320,
+            "end": 221640,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "services.",
+            "start": 221640,
+            "end": 221960,
+            "confidence": 0.98291016,
+            "speaker": null
+        },
+        {
+            "text": "Similarly,",
+            "start": 223080,
+            "end": 223720,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "using",
+            "start": 223720,
+            "end": 224040,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 224040,
+            "end": 224480,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 224480,
+            "end": 224640,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "complete",
+            "start": 224640,
+            "end": 225240,
+            "confidence": 0.9916992,
+            "speaker": null
+        },
+        {
+            "text": "particularly",
+            "start": 225240,
+            "end": 226120,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "different",
+            "start": 226120,
+            "end": 226440,
+            "confidence": 0.984375,
+            "speaker": null
+        },
+        {
+            "text": "difficult",
+            "start": 227480,
+            "end": 228120,
+            "confidence": 0.7631836,
+            "speaker": null
+        },
+        {
+            "text": "or",
+            "start": 228440,
+            "end": 228760,
+            "confidence": 0.99609375,
+            "speaker": null
+        },
+        {
+            "text": "dangerous",
+            "start": 228760,
+            "end": 229320,
+            "confidence": 0.9998779,
+            "speaker": null
+        },
+        {
+            "text": "tasks",
+            "start": 229320,
+            "end": 229760,
+            "confidence": 0.86279297,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 229760,
+            "end": 230000,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "help",
+            "start": 230000,
+            "end": 230240,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "prevent",
+            "start": 230240,
+            "end": 230760,
+            "confidence": 0.748291,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 230760,
+            "end": 231080,
+            "confidence": 0.9921875,
+            "speaker": null
+        },
+        {
+            "text": "risk",
+            "start": 231080,
+            "end": 231400,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 231480,
+            "end": 231880,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "injury",
+            "start": 233320,
+            "end": 233840,
+            "confidence": 0.9680176,
+            "speaker": null
+        },
+        {
+            "text": "or",
+            "start": 233840,
+            "end": 234160,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "harm",
+            "start": 234160,
+            "end": 234480,
+            "confidence": 0.9987793,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 234480,
+            "end": 234720,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "human.",
+            "start": 234720,
+            "end": 235080,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "An",
+            "start": 235560,
+            "end": 235880,
+            "confidence": 0.9824219,
+            "speaker": null
+        },
+        {
+            "text": "example",
+            "start": 235880,
+            "end": 236560,
+            "confidence": 0.9998372,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 236560,
+            "end": 236920,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 236920,
+            "end": 237560,
+            "confidence": 0.99609375,
+            "speaker": null
+        },
+        {
+            "text": "taking",
+            "start": 237960,
+            "end": 238360,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "risk",
+            "start": 238440,
+            "end": 238800,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 238800,
+            "end": 239040,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "place",
+            "start": 239040,
+            "end": 239280,
+            "confidence": 0.9897461,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 239280,
+            "end": 239560,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "humans",
+            "start": 239560,
+            "end": 240160,
+            "confidence": 0.99731445,
+            "speaker": null
+        },
+        {
+            "text": "would",
+            "start": 240160,
+            "end": 240440,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "be",
+            "start": 240440,
+            "end": 240680,
+            "confidence": 0.99121094,
+            "speaker": null
+        },
+        {
+            "text": "robots",
+            "start": 240680,
+            "end": 241280,
+            "confidence": 0.9757487,
+            "speaker": null
+        },
+        {
+            "text": "being",
+            "start": 241280,
+            "end": 241600,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "used",
+            "start": 241600,
+            "end": 241920,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 241920,
+            "end": 242200,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "areas",
+            "start": 242200,
+            "end": 242520,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "with",
+            "start": 242600,
+            "end": 242880,
+            "confidence": 0.9902344,
+            "speaker": null
+        },
+        {
+            "text": "high",
+            "start": 242880,
+            "end": 243120,
+            "confidence": 0.9814453,
+            "speaker": null
+        },
+        {
+            "text": "radiations.",
+            "start": 243120,
+            "end": 243800,
+            "confidence": 0.91435546,
+            "speaker": null
+        },
+        {
+            "text": "Humans",
+            "start": 244440,
+            "end": 244960,
+            "confidence": 0.9968262,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 244960,
+            "end": 245160,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "get",
+            "start": 245160,
+            "end": 245480,
+            "confidence": 0.99316406,
+            "speaker": null
+        },
+        {
+            "text": "seriously",
+            "start": 245480,
+            "end": 246120,
+            "confidence": 0.9951172,
+            "speaker": null
+        },
+        {
+            "text": "sick",
+            "start": 246120,
+            "end": 246400,
+            "confidence": 0.9987793,
+            "speaker": null
+        },
+        {
+            "text": "or",
+            "start": 246400,
+            "end": 246560,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "die",
+            "start": 246560,
+            "end": 246840,
+            "confidence": 0.8232422,
+            "speaker": null
+        },
+        {
+            "text": "from",
+            "start": 246840,
+            "end": 247080,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "radiation,",
+            "start": 247080,
+            "end": 247560,
+            "confidence": 0.91445315,
+            "speaker": null
+        },
+        {
+            "text": "but",
+            "start": 247560,
+            "end": 247760,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 247760,
+            "end": 247960,
+            "confidence": 0.97509766,
+            "speaker": null
+        },
+        {
+            "text": "robot",
+            "start": 247960,
+            "end": 248360,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "would",
+            "start": 248360,
+            "end": 248520,
+            "confidence": 0.9448242,
+            "speaker": null
+        },
+        {
+            "text": "be",
+            "start": 248520,
+            "end": 248680,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "unaffected",
+            "start": 248680,
+            "end": 249320,
+            "confidence": 0.98502606,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 249670,
+            "end": 249830,
+            "confidence": 0.97753906,
+            "speaker": null
+        },
+        {
+            "text": "if",
+            "start": 249830,
+            "end": 250070,
+            "confidence": 0.9394531,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 250070,
+            "end": 250270,
+            "confidence": 0.42895508,
+            "speaker": null
+        },
+        {
+            "text": "fatal",
+            "start": 250270,
+            "end": 250750,
+            "confidence": 0.7471517,
+            "speaker": null
+        },
+        {
+            "text": "error",
+            "start": 250750,
+            "end": 251110,
+            "confidence": 0.8129883,
+            "speaker": null
+        },
+        {
+            "text": "were",
+            "start": 251350,
+            "end": 251630,
+            "confidence": 0.72265625,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 251630,
+            "end": 251910,
+            "confidence": 0.95751953,
+            "speaker": null
+        },
+        {
+            "text": "occur,",
+            "start": 252150,
+            "end": 252790,
+            "confidence": 0.998291,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 253110,
+            "end": 253390,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "robot",
+            "start": 253390,
+            "end": 253790,
+            "confidence": 0.98567706,
+            "speaker": null
+        },
+        {
+            "text": "could",
+            "start": 253790,
+            "end": 253990,
+            "confidence": 0.9057617,
+            "speaker": null
+        },
+        {
+            "text": "be",
+            "start": 253990,
+            "end": 254190,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "built",
+            "start": 254190,
+            "end": 254550,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "again",
+            "start": 254550,
+            "end": 254870,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "then",
+            "start": 256470,
+            "end": 256870,
+            "confidence": 0.8408203,
+            "speaker": null
+        },
+        {
+            "text": "24,",
+            "start": 256950,
+            "end": 257454,
+            "confidence": 0.96208,
+            "speaker": null
+        },
+        {
+            "text": "7",
+            "start": 257566,
+            "end": 258070,
+            "confidence": 0.96208,
+            "speaker": null
+        },
+        {
+            "text": "availability",
+            "start": 258070,
+            "end": 258630,
+            "confidence": 0.70825195,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 258870,
+            "end": 259350,
+            "confidence": 0.98779297,
+            "speaker": null
+        },
+        {
+            "text": "programs",
+            "start": 259350,
+            "end": 259790,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "are",
+            "start": 259790,
+            "end": 260070,
+            "confidence": 0.99316406,
+            "speaker": null
+        },
+        {
+            "text": "available",
+            "start": 260470,
+            "end": 260870,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "at",
+            "start": 261030,
+            "end": 261350,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "all",
+            "start": 261350,
+            "end": 261590,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "times.",
+            "start": 261590,
+            "end": 261910,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "Various",
+            "start": 262230,
+            "end": 262670,
+            "confidence": 0.7910156,
+            "speaker": null
+        },
+        {
+            "text": "human",
+            "start": 262670,
+            "end": 263030,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "work",
+            "start": 263030,
+            "end": 263390,
+            "confidence": 0.9824219,
+            "speaker": null
+        },
+        {
+            "text": "8",
+            "start": 263390,
+            "end": 263670,
+            "confidence": 0.53955,
+            "speaker": null
+        },
+        {
+            "text": "hours",
+            "start": 263670,
+            "end": 263910,
+            "confidence": 0.9946289,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 263910,
+            "end": 264070,
+            "confidence": 0.97021484,
+            "speaker": null
+        },
+        {
+            "text": "day.",
+            "start": 264070,
+            "end": 264270,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "Machines",
+            "start": 264270,
+            "end": 264710,
+            "confidence": 0.9991862,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 264710,
+            "end": 264950,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "work",
+            "start": 264950,
+            "end": 265270,
+            "confidence": 0.98583984,
+            "speaker": null
+        },
+        {
+            "text": "all",
+            "start": 265270,
+            "end": 265630,
+            "confidence": 0.9951172,
+            "speaker": null
+        },
+        {
+            "text": "through",
+            "start": 265630,
+            "end": 265869,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 265869,
+            "end": 266030,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "day",
+            "start": 266030,
+            "end": 266190,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 266190,
+            "end": 266390,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "night",
+            "start": 266390,
+            "end": 266710,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 267190,
+            "end": 267550,
+            "confidence": 0.9140625,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 267550,
+            "end": 267990,
+            "confidence": 0.8754883,
+            "speaker": null
+        },
+        {
+            "text": "powered",
+            "start": 267990,
+            "end": 268350,
+            "confidence": 0.9650879,
+            "speaker": null
+        },
+        {
+            "text": "chatbot",
+            "start": 268350,
+            "end": 268950,
+            "confidence": 0.9140625,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 268950,
+            "end": 269190,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "provide",
+            "start": 269190,
+            "end": 269510,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "customer",
+            "start": 269670,
+            "end": 270230,
+            "confidence": 0.9992676,
+            "speaker": null
+        },
+        {
+            "text": "services",
+            "start": 270230,
+            "end": 270550,
+            "confidence": 0.97802734,
+            "speaker": null
+        },
+        {
+            "text": "even",
+            "start": 271030,
+            "end": 271390,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "during",
+            "start": 271390,
+            "end": 271750,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "off",
+            "start": 271830,
+            "end": 272230,
+            "confidence": 0.98876953,
+            "speaker": null
+        },
+        {
+            "text": "hours.",
+            "start": 272230,
+            "end": 272630,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "This",
+            "start": 272950,
+            "end": 273270,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 273270,
+            "end": 273550,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "help",
+            "start": 273550,
+            "end": 273830,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "companies",
+            "start": 273830,
+            "end": 274150,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 274150,
+            "end": 274470,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "produce",
+            "start": 274470,
+            "end": 274950,
+            "confidence": 0.9992676,
+            "speaker": null
+        },
+        {
+            "text": "more",
+            "start": 274950,
+            "end": 275270,
+            "confidence": 0.9946289,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 275580,
+            "end": 275700,
+            "confidence": 0.98046875,
+            "speaker": null
+        },
+        {
+            "text": "provide",
+            "start": 275700,
+            "end": 275940,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 275940,
+            "end": 276220,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "better",
+            "start": 276220,
+            "end": 276540,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "customer",
+            "start": 276620,
+            "end": 277340,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "experience",
+            "start": 277740,
+            "end": 278140,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "than",
+            "start": 278380,
+            "end": 278700,
+            "confidence": 0.6225586,
+            "speaker": null
+        },
+        {
+            "text": "humans",
+            "start": 278700,
+            "end": 279300,
+            "confidence": 0.82006836,
+            "speaker": null
+        },
+        {
+            "text": "who",
+            "start": 279300,
+            "end": 279460,
+            "confidence": 0.3317871,
+            "speaker": null
+        },
+        {
+            "text": "provide",
+            "start": 279460,
+            "end": 279740,
+            "confidence": 0.97509766,
+            "speaker": null
+        },
+        {
+            "text": "alone",
+            "start": 279900,
+            "end": 280540,
+            "confidence": 0.9692383,
+            "speaker": null
+        },
+        {
+            "text": "unbiased",
+            "start": 281020,
+            "end": 281860,
+            "confidence": 0.9984375,
+            "speaker": null
+        },
+        {
+            "text": "decision",
+            "start": 281860,
+            "end": 282140,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "making",
+            "start": 282300,
+            "end": 282700,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "human",
+            "start": 283100,
+            "end": 283500,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "disagree",
+            "start": 283500,
+            "end": 284300,
+            "confidence": 0.9817708,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 284300,
+            "end": 284620,
+            "confidence": 0.61816406,
+            "speaker": null
+        },
+        {
+            "text": "allow",
+            "start": 284620,
+            "end": 284860,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "their",
+            "start": 284860,
+            "end": 285100,
+            "confidence": 0.97265625,
+            "speaker": null
+        },
+        {
+            "text": "biases",
+            "start": 285100,
+            "end": 285580,
+            "confidence": 0.9838867,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 285580,
+            "end": 285700,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "leak",
+            "start": 285700,
+            "end": 285940,
+            "confidence": 0.9406738,
+            "speaker": null
+        },
+        {
+            "text": "through",
+            "start": 285940,
+            "end": 286140,
+            "confidence": 0.87353516,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 286140,
+            "end": 286340,
+            "confidence": 0.95751953,
+            "speaker": null
+        },
+        {
+            "text": "their",
+            "start": 286340,
+            "end": 286500,
+            "confidence": 0.9628906,
+            "speaker": null
+        },
+        {
+            "text": "decision",
+            "start": 286500,
+            "end": 286780,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "all",
+            "start": 286860,
+            "end": 287140,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 287140,
+            "end": 287260,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "time.",
+            "start": 287260,
+            "end": 287500,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "All",
+            "start": 287900,
+            "end": 288220,
+            "confidence": 0.97558594,
+            "speaker": null
+        },
+        {
+            "text": "human",
+            "start": 288220,
+            "end": 288500,
+            "confidence": 0.80859375,
+            "speaker": null
+        },
+        {
+            "text": "advices",
+            "start": 288500,
+            "end": 289060,
+            "confidence": 0.6660156,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 289060,
+            "end": 289300,
+            "confidence": 0.9873047,
+            "speaker": null
+        },
+        {
+            "text": "even",
+            "start": 289300,
+            "end": 289500,
+            "confidence": 0.9370117,
+            "speaker": null
+        },
+        {
+            "text": "if",
+            "start": 289500,
+            "end": 289700,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "we",
+            "start": 289700,
+            "end": 289860,
+            "confidence": 0.7739258,
+            "speaker": null
+        },
+        {
+            "text": "try",
+            "start": 289860,
+            "end": 290060,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 290060,
+            "end": 290260,
+            "confidence": 0.99316406,
+            "speaker": null
+        },
+        {
+            "text": "solve",
+            "start": 290260,
+            "end": 290540,
+            "confidence": 0.9953613,
+            "speaker": null
+        },
+        {
+            "text": "for",
+            "start": 290540,
+            "end": 290660,
+            "confidence": 0.99609375,
+            "speaker": null
+        },
+        {
+            "text": "them",
+            "start": 290660,
+            "end": 290900,
+            "confidence": 0.9765625,
+            "speaker": null
+        },
+        {
+            "text": "sometimes",
+            "start": 290900,
+            "end": 291459,
+            "confidence": 0.9248047,
+            "speaker": null
+        },
+        {
+            "text": "manage",
+            "start": 291459,
+            "end": 291660,
+            "confidence": 0.9926758,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 291660,
+            "end": 291860,
+            "confidence": 0.98876953,
+            "speaker": null
+        },
+        {
+            "text": "sneak",
+            "start": 291860,
+            "end": 292100,
+            "confidence": 0.84814453,
+            "speaker": null
+        },
+        {
+            "text": "through",
+            "start": 292100,
+            "end": 292260,
+            "confidence": 0.93847656,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 292260,
+            "end": 292420,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "cracks",
+            "start": 292420,
+            "end": 293020,
+            "confidence": 0.9625651,
+            "speaker": null
+        },
+        {
+            "text": "then",
+            "start": 294300,
+            "end": 294660,
+            "confidence": 0.6982422,
+            "speaker": null
+        },
+        {
+            "text": "repetitive",
+            "start": 294660,
+            "end": 295300,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "jobs,",
+            "start": 295300,
+            "end": 295860,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "cost",
+            "start": 295860,
+            "end": 296140,
+            "confidence": 0.9951172,
+            "speaker": null
+        },
+        {
+            "text": "reduction,",
+            "start": 296140,
+            "end": 296740,
+            "confidence": 0.93343097,
+            "speaker": null
+        },
+        {
+            "text": "data",
+            "start": 296740,
+            "end": 297020,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "acquisitions,",
+            "start": 297020,
+            "end": 297660,
+            "confidence": 0.9433594,
+            "speaker": null
+        },
+        {
+            "text": "analysis",
+            "start": 297660,
+            "end": 298460,
+            "confidence": 0.86116534,
+            "speaker": null
+        },
+        {
+            "text": "are",
+            "start": 298460,
+            "end": 298660,
+            "confidence": 0.89746094,
+            "speaker": null
+        },
+        {
+            "text": "all",
+            "start": 298660,
+            "end": 298940,
+            "confidence": 0.7060547,
+            "speaker": null
+        },
+        {
+            "text": "also",
+            "start": 299420,
+            "end": 299740,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "these",
+            "start": 299740,
+            "end": 300020,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "three",
+            "start": 300020,
+            "end": 300380,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "advantages",
+            "start": 300380,
+            "end": 301100,
+            "confidence": 0.9977214,
+            "speaker": null
+        },
+        {
+            "text": "if",
+            "start": 301940,
+            "end": 302060,
+            "confidence": 0.97558594,
+            "speaker": null
+        },
+        {
+            "text": "we",
+            "start": 302060,
+            "end": 302220,
+            "confidence": 0.89746094,
+            "speaker": null
+        },
+        {
+            "text": "talk",
+            "start": 302220,
+            "end": 302420,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "about",
+            "start": 302420,
+            "end": 302660,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "disadvantages",
+            "start": 302660,
+            "end": 303420,
+            "confidence": 0.9607422,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 303420,
+            "end": 303700,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "artificial",
+            "start": 303700,
+            "end": 304260,
+            "confidence": 0.9838867,
+            "speaker": null
+        },
+        {
+            "text": "intelligence",
+            "start": 304260,
+            "end": 304980,
+            "confidence": 0.9864502,
+            "speaker": null
+        },
+        {
+            "text": "Costly",
+            "start": 305060,
+            "end": 305700,
+            "confidence": 0.98535156,
+            "speaker": null
+        },
+        {
+            "text": "Implementation",
+            "start": 305700,
+            "end": 306500,
+            "confidence": 0.99886066,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 306820,
+            "end": 307140,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "biggest",
+            "start": 307140,
+            "end": 307540,
+            "confidence": 0.99975586,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 307540,
+            "end": 307780,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "most",
+            "start": 307780,
+            "end": 308060,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "obvious",
+            "start": 308060,
+            "end": 308540,
+            "confidence": 0.9987793,
+            "speaker": null
+        },
+        {
+            "text": "drawback",
+            "start": 308540,
+            "end": 309020,
+            "confidence": 0.99780273,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 309020,
+            "end": 309220,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "implementing",
+            "start": 309220,
+            "end": 309940,
+            "confidence": 0.99934894,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 309940,
+            "end": 310420,
+            "confidence": 0.9892578,
+            "speaker": null
+        },
+        {
+            "text": "is",
+            "start": 310660,
+            "end": 310980,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "that",
+            "start": 310980,
+            "end": 311260,
+            "confidence": 0.97509766,
+            "speaker": null
+        },
+        {
+            "text": "its",
+            "start": 311260,
+            "end": 311540,
+            "confidence": 0.9682617,
+            "speaker": null
+        },
+        {
+            "text": "development",
+            "start": 311540,
+            "end": 311860,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 312020,
+            "end": 312300,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "be",
+            "start": 312300,
+            "end": 312500,
+            "confidence": 0.9951172,
+            "speaker": null
+        },
+        {
+            "text": "extremely",
+            "start": 312500,
+            "end": 313140,
+            "confidence": 0.9992676,
+            "speaker": null
+        },
+        {
+            "text": "costly.",
+            "start": 313140,
+            "end": 313780,
+            "confidence": 0.6140137,
+            "speaker": null
+        },
+        {
+            "text": "Depending",
+            "start": 313780,
+            "end": 314260,
+            "confidence": 0.99975586,
+            "speaker": null
+        },
+        {
+            "text": "on",
+            "start": 314260,
+            "end": 314460,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "what",
+            "start": 314460,
+            "end": 314700,
+            "confidence": 0.87402344,
+            "speaker": null
+        },
+        {
+            "text": "exactly",
+            "start": 314700,
+            "end": 315260,
+            "confidence": 0.8515625,
+            "speaker": null
+        },
+        {
+            "text": "you",
+            "start": 315260,
+            "end": 315420,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "need",
+            "start": 315420,
+            "end": 315700,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 315940,
+            "end": 316460,
+            "confidence": 0.9916992,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 316460,
+            "end": 316580,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "do,",
+            "start": 316580,
+            "end": 316740,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 316740,
+            "end": 316980,
+            "confidence": 0.96240234,
+            "speaker": null
+        },
+        {
+            "text": "cost",
+            "start": 316980,
+            "end": 317260,
+            "confidence": 0.97314453,
+            "speaker": null
+        },
+        {
+            "text": "changes.",
+            "start": 317260,
+            "end": 317940,
+            "confidence": 0.82006836,
+            "speaker": null
+        },
+        {
+            "text": "One",
+            "start": 318100,
+            "end": 318460,
+            "confidence": 0.9951172,
+            "speaker": null
+        },
+        {
+            "text": "estimate",
+            "start": 318460,
+            "end": 318940,
+            "confidence": 0.99975586,
+            "speaker": null
+        },
+        {
+            "text": "says",
+            "start": 318940,
+            "end": 319260,
+            "confidence": 0.99121094,
+            "speaker": null
+        },
+        {
+            "text": "that",
+            "start": 319260,
+            "end": 319500,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 319500,
+            "end": 319660,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "cost",
+            "start": 319660,
+            "end": 319900,
+            "confidence": 0.8544922,
+            "speaker": null
+        },
+        {
+            "text": "for",
+            "start": 319900,
+            "end": 320140,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 320140,
+            "end": 320300,
+            "confidence": 0.9902344,
+            "speaker": null
+        },
+        {
+            "text": "fully",
+            "start": 320300,
+            "end": 320620,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "eliminated",
+            "start": 320620,
+            "end": 321260,
+            "confidence": 0.8035644,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 321260,
+            "end": 321700,
+            "confidence": 0.7807617,
+            "speaker": null
+        },
+        {
+            "text": "solution",
+            "start": 321700,
+            "end": 322140,
+            "confidence": 0.998291,
+            "speaker": null
+        },
+        {
+            "text": "for",
+            "start": 322140,
+            "end": 322420,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "most",
+            "start": 322420,
+            "end": 322700,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "businesses",
+            "start": 322700,
+            "end": 323340,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "range",
+            "start": 323340,
+            "end": 323820,
+            "confidence": 0.9819336,
+            "speaker": null
+        },
+        {
+            "text": "from",
+            "start": 323820,
+            "end": 324100,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "$20000",
+            "start": 324340,
+            "end": 325420,
+            "confidence": 0.86068,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 325420,
+            "end": 325660,
+            "confidence": 0.7949219,
+            "speaker": null
+        },
+        {
+            "text": "well",
+            "start": 325660,
+            "end": 325900,
+            "confidence": 0.5283203,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 325900,
+            "end": 326100,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 326100,
+            "end": 326220,
+            "confidence": 0.99609375,
+            "speaker": null
+        },
+        {
+            "text": "millions.",
+            "start": 326220,
+            "end": 326760,
+            "confidence": 0.9699707,
+            "speaker": null
+        },
+        {
+            "text": "The",
+            "start": 327070,
+            "end": 327190,
+            "confidence": 0.9838867,
+            "speaker": null
+        },
+        {
+            "text": "cost",
+            "start": 327190,
+            "end": 327470,
+            "confidence": 0.5288086,
+            "speaker": null
+        },
+        {
+            "text": "balances",
+            "start": 327550,
+            "end": 328110,
+            "confidence": 0.9165039,
+            "speaker": null
+        },
+        {
+            "text": "out",
+            "start": 328110,
+            "end": 328430,
+            "confidence": 0.8569336,
+            "speaker": null
+        },
+        {
+            "text": "later",
+            "start": 328430,
+            "end": 328750,
+            "confidence": 0.87353516,
+            "speaker": null
+        },
+        {
+            "text": "on",
+            "start": 328830,
+            "end": 329190,
+            "confidence": 0.98779297,
+            "speaker": null
+        },
+        {
+            "text": "down",
+            "start": 329190,
+            "end": 329510,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 329510,
+            "end": 329750,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "line",
+            "start": 329750,
+            "end": 330030,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "once",
+            "start": 330030,
+            "end": 330350,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 330350,
+            "end": 330590,
+            "confidence": 0.9946289,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 330590,
+            "end": 330950,
+            "confidence": 0.9958496,
+            "speaker": null
+        },
+        {
+            "text": "is",
+            "start": 330950,
+            "end": 331110,
+            "confidence": 0.99316406,
+            "speaker": null
+        },
+        {
+            "text": "fully",
+            "start": 331110,
+            "end": 331430,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "implemented",
+            "start": 331430,
+            "end": 332110,
+            "confidence": 0.99934894,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 332110,
+            "end": 332350,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 332350,
+            "end": 332590,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "help",
+            "start": 332590,
+            "end": 332870,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "streamline",
+            "start": 332870,
+            "end": 333430,
+            "confidence": 0.953125,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 333430,
+            "end": 333630,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "workflow.",
+            "start": 333630,
+            "end": 334350,
+            "confidence": 0.88183594,
+            "speaker": null
+        },
+        {
+            "text": "But",
+            "start": 334430,
+            "end": 334750,
+            "confidence": 0.8691406,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 334750,
+            "end": 334950,
+            "confidence": 0.53125,
+            "speaker": null
+        },
+        {
+            "text": "upfront",
+            "start": 334950,
+            "end": 335430,
+            "confidence": 0.91679686,
+            "speaker": null
+        },
+        {
+            "text": "cost",
+            "start": 335430,
+            "end": 335710,
+            "confidence": 0.62158203,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 335710,
+            "end": 335990,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "be",
+            "start": 335990,
+            "end": 336150,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "intimidating",
+            "start": 336150,
+            "end": 336910,
+            "confidence": 0.99938965,
+            "speaker": null
+        },
+        {
+            "text": "if",
+            "start": 337150,
+            "end": 337550,
+            "confidence": 0.9873047,
+            "speaker": null
+        },
+        {
+            "text": "not",
+            "start": 337870,
+            "end": 338230,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "prohibitive.",
+            "start": 338230,
+            "end": 338910,
+            "confidence": 0.89746094,
+            "speaker": null
+        },
+        {
+            "text": "Then",
+            "start": 340750,
+            "end": 341030,
+            "confidence": 0.98779297,
+            "speaker": null
+        },
+        {
+            "text": "we",
+            "start": 341030,
+            "end": 341190,
+            "confidence": 0.99609375,
+            "speaker": null
+        },
+        {
+            "text": "have",
+            "start": 341190,
+            "end": 341350,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 341350,
+            "end": 341470,
+            "confidence": 0.80859375,
+            "speaker": null
+        },
+        {
+            "text": "degradation.",
+            "start": 341470,
+            "end": 342190,
+            "confidence": 0.9871826,
+            "speaker": null
+        },
+        {
+            "text": "This",
+            "start": 342669,
+            "end": 342990,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "may",
+            "start": 342990,
+            "end": 343230,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "not",
+            "start": 343230,
+            "end": 343510,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "be",
+            "start": 343510,
+            "end": 343790,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "as",
+            "start": 343790,
+            "end": 344030,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "obvious",
+            "start": 344030,
+            "end": 344470,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 344470,
+            "end": 344750,
+            "confidence": 0.97265625,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 344750,
+            "end": 344950,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "downside",
+            "start": 344950,
+            "end": 345470,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "as",
+            "start": 345470,
+            "end": 345790,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 345790,
+            "end": 345990,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "one",
+            "start": 345990,
+            "end": 346230,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "cited",
+            "start": 346230,
+            "end": 346670,
+            "confidence": 0.96899414,
+            "speaker": null
+        },
+        {
+            "text": "above,",
+            "start": 346670,
+            "end": 347150,
+            "confidence": 0.87939453,
+            "speaker": null
+        },
+        {
+            "text": "but",
+            "start": 347230,
+            "end": 347590,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "machines",
+            "start": 347590,
+            "end": 348030,
+            "confidence": 0.9983724,
+            "speaker": null
+        },
+        {
+            "text": "generally",
+            "start": 348030,
+            "end": 348430,
+            "confidence": 0.8469238,
+            "speaker": null
+        },
+        {
+            "text": "degrade",
+            "start": 348430,
+            "end": 348910,
+            "confidence": 0.92089844,
+            "speaker": null
+        },
+        {
+            "text": "over",
+            "start": 348910,
+            "end": 349150,
+            "confidence": 0.9794922,
+            "speaker": null
+        },
+        {
+            "text": "time.",
+            "start": 349150,
+            "end": 349470,
+            "confidence": 0.9482422,
+            "speaker": null
+        },
+        {
+            "text": "For",
+            "start": 349710,
+            "end": 349990,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "example,",
+            "start": 349990,
+            "end": 350510,
+            "confidence": 0.96402997,
+            "speaker": null
+        },
+        {
+            "text": "if",
+            "start": 350510,
+            "end": 350750,
+            "confidence": 0.94091797,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 350750,
+            "end": 351230,
+            "confidence": 0.88964844,
+            "speaker": null
+        },
+        {
+            "text": "is",
+            "start": 351230,
+            "end": 351470,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "installed",
+            "start": 351470,
+            "end": 351990,
+            "confidence": 0.89241534,
+            "speaker": null
+        },
+        {
+            "text": "into",
+            "start": 351990,
+            "end": 352230,
+            "confidence": 0.9868164,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 352230,
+            "end": 352510,
+            "confidence": 0.93359375,
+            "speaker": null
+        },
+        {
+            "text": "machine",
+            "start": 352510,
+            "end": 352990,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "on",
+            "start": 353170,
+            "end": 353330,
+            "confidence": 0.50927734,
+            "speaker": null
+        },
+        {
+            "text": "an",
+            "start": 353330,
+            "end": 353530,
+            "confidence": 0.98291016,
+            "speaker": null
+        },
+        {
+            "text": "assembly",
+            "start": 353530,
+            "end": 354090,
+            "confidence": 0.9876709,
+            "speaker": null
+        },
+        {
+            "text": "line,",
+            "start": 354090,
+            "end": 354450,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "eventually",
+            "start": 354690,
+            "end": 355330,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 355330,
+            "end": 355530,
+            "confidence": 0.9794922,
+            "speaker": null
+        },
+        {
+            "text": "part",
+            "start": 355530,
+            "end": 355770,
+            "confidence": 0.70410156,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 355770,
+            "end": 356010,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 356010,
+            "end": 356130,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "machine",
+            "start": 356130,
+            "end": 356490,
+            "confidence": 0.9972331,
+            "speaker": null
+        },
+        {
+            "text": "will",
+            "start": 356490,
+            "end": 356690,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "start",
+            "start": 356690,
+            "end": 356930,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 356930,
+            "end": 357170,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "wear",
+            "start": 357170,
+            "end": 357570,
+            "confidence": 0.678833,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 357650,
+            "end": 357970,
+            "confidence": 0.9838867,
+            "speaker": null
+        },
+        {
+            "text": "unless",
+            "start": 357970,
+            "end": 358370,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 358370,
+            "end": 358570,
+            "confidence": 0.9916992,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 358570,
+            "end": 358890,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "has",
+            "start": 358890,
+            "end": 359090,
+            "confidence": 0.9785156,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 359090,
+            "end": 359290,
+            "confidence": 0.9814453,
+            "speaker": null
+        },
+        {
+            "text": "self",
+            "start": 359290,
+            "end": 359570,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "preparing",
+            "start": 359570,
+            "end": 360210,
+            "confidence": 0.87093097,
+            "speaker": null
+        },
+        {
+            "text": "function,",
+            "start": 360530,
+            "end": 361090,
+            "confidence": 0.8806966,
+            "speaker": null
+        },
+        {
+            "text": "it",
+            "start": 361330,
+            "end": 361650,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "will",
+            "start": 361650,
+            "end": 361890,
+            "confidence": 0.99365234,
+            "speaker": null
+        },
+        {
+            "text": "eventually",
+            "start": 361890,
+            "end": 362410,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "break.",
+            "start": 362410,
+            "end": 362770,
+            "confidence": 0.5292969,
+            "speaker": null
+        },
+        {
+            "text": "Likewise,",
+            "start": 362850,
+            "end": 363450,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 363450,
+            "end": 363610,
+            "confidence": 0.9946289,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 363610,
+            "end": 363930,
+            "confidence": 0.9897461,
+            "speaker": null
+        },
+        {
+            "text": "itself",
+            "start": 363930,
+            "end": 364290,
+            "confidence": 0.9951172,
+            "speaker": null
+        },
+        {
+            "text": "can",
+            "start": 364290,
+            "end": 364530,
+            "confidence": 0.9926758,
+            "speaker": null
+        },
+        {
+            "text": "become",
+            "start": 364530,
+            "end": 364850,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "outdated",
+            "start": 364850,
+            "end": 365530,
+            "confidence": 0.9275716,
+            "speaker": null
+        },
+        {
+            "text": "if",
+            "start": 365530,
+            "end": 365770,
+            "confidence": 0.9868164,
+            "speaker": null
+        },
+        {
+            "text": "not",
+            "start": 365770,
+            "end": 365970,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "trained",
+            "start": 365970,
+            "end": 366330,
+            "confidence": 0.87231445,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 366330,
+            "end": 366530,
+            "confidence": 0.8666992,
+            "speaker": null
+        },
+        {
+            "text": "learn",
+            "start": 366530,
+            "end": 366810,
+            "confidence": 0.96972656,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 366810,
+            "end": 366970,
+            "confidence": 0.99609375,
+            "speaker": null
+        },
+        {
+            "text": "regularly",
+            "start": 366970,
+            "end": 367530,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "evaluated",
+            "start": 367530,
+            "end": 368050,
+            "confidence": 0.9760742,
+            "speaker": null
+        },
+        {
+            "text": "by",
+            "start": 368050,
+            "end": 368290,
+            "confidence": 0.99365234,
+            "speaker": null
+        },
+        {
+            "text": "human",
+            "start": 368290,
+            "end": 368530,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "data",
+            "start": 368530,
+            "end": 368810,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "scientists.",
+            "start": 368810,
+            "end": 369410,
+            "confidence": 0.87320966,
+            "speaker": null
+        },
+        {
+            "text": "The",
+            "start": 369810,
+            "end": 370130,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "model",
+            "start": 370130,
+            "end": 370490,
+            "confidence": 0.998291,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 370490,
+            "end": 370650,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "training",
+            "start": 370650,
+            "end": 370970,
+            "confidence": 0.9580078,
+            "speaker": null
+        },
+        {
+            "text": "data",
+            "start": 370970,
+            "end": 371330,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "used",
+            "start": 371330,
+            "end": 371650,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 371650,
+            "end": 371890,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "create",
+            "start": 371890,
+            "end": 372210,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 372210,
+            "end": 372530,
+            "confidence": 0.9946289,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 372530,
+            "end": 372930,
+            "confidence": 0.998291,
+            "speaker": null
+        },
+        {
+            "text": "will",
+            "start": 372930,
+            "end": 373170,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "eventually",
+            "start": 373170,
+            "end": 373650,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "be",
+            "start": 373650,
+            "end": 373850,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "old",
+            "start": 373850,
+            "end": 374050,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 374050,
+            "end": 374250,
+            "confidence": 0.9838867,
+            "speaker": null
+        },
+        {
+            "text": "outdated.",
+            "start": 374250,
+            "end": 374770,
+            "confidence": 0.8569336,
+            "speaker": null
+        },
+        {
+            "text": "We",
+            "start": 375090,
+            "end": 375370,
+            "confidence": 0.34350586,
+            "speaker": null
+        },
+        {
+            "text": "think",
+            "start": 375370,
+            "end": 375610,
+            "confidence": 0.8847656,
+            "speaker": null
+        },
+        {
+            "text": "that",
+            "start": 375610,
+            "end": 375850,
+            "confidence": 0.9902344,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 375850,
+            "end": 376050,
+            "confidence": 0.99316406,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 376050,
+            "end": 376450,
+            "confidence": 0.9916992,
+            "speaker": null
+        },
+        {
+            "text": "trained",
+            "start": 376450,
+            "end": 376770,
+            "confidence": 0.6088867,
+            "speaker": null
+        },
+        {
+            "text": "will",
+            "start": 376770,
+            "end": 377050,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "also",
+            "start": 377050,
+            "end": 377290,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "be",
+            "start": 377290,
+            "end": 377570,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "unless",
+            "start": 377570,
+            "end": 378130,
+            "confidence": 0.9958496,
+            "speaker": null
+        },
+        {
+            "text": "you",
+            "start": 378130,
+            "end": 378410,
+            "confidence": 0.36401367,
+            "speaker": null
+        },
+        {
+            "text": "train",
+            "start": 378410,
+            "end": 378730,
+            "confidence": 0.8034668,
+            "speaker": null
+        },
+        {
+            "text": "on",
+            "start": 378730,
+            "end": 379010,
+            "confidence": 0.875,
+            "speaker": null
+        },
+        {
+            "text": "program",
+            "start": 379170,
+            "end": 379410,
+            "confidence": 0.9926758,
+            "speaker": null
+        },
+        {
+            "text": "to",
+            "start": 379410,
+            "end": 379690,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "learn",
+            "start": 379690,
+            "end": 379930,
+            "confidence": 0.9970703,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 379930,
+            "end": 380130,
+            "confidence": 0.9770508,
+            "speaker": null
+        },
+        {
+            "text": "grow",
+            "start": 380130,
+            "end": 380410,
+            "confidence": 0.51708984,
+            "speaker": null
+        },
+        {
+            "text": "on",
+            "start": 380410,
+            "end": 380690,
+            "confidence": 0.9897461,
+            "speaker": null
+        },
+        {
+            "text": "its",
+            "start": 380690,
+            "end": 380890,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "own.",
+            "start": 380890,
+            "end": 381170,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "Third,",
+            "start": 381570,
+            "end": 381890,
+            "confidence": 0.9770508,
+            "speaker": null
+        },
+        {
+            "text": "no",
+            "start": 381890,
+            "end": 382090,
+            "confidence": 0.9838867,
+            "speaker": null
+        },
+        {
+            "text": "improvement",
+            "start": 382090,
+            "end": 382530,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "with",
+            "start": 382530,
+            "end": 382770,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "experience.",
+            "start": 382770,
+            "end": 383090,
+            "confidence": 0.99609375,
+            "speaker": null
+        },
+        {
+            "text": "Four",
+            "start": 383490,
+            "end": 383850,
+            "confidence": 0.4050293,
+            "speaker": null
+        },
+        {
+            "text": "Produce",
+            "start": 383850,
+            "end": 384250,
+            "confidence": 0.96191406,
+            "speaker": null
+        },
+        {
+            "text": "jobs",
+            "start": 384250,
+            "end": 384690,
+            "confidence": 0.7788086,
+            "speaker": null
+        },
+        {
+            "text": "for",
+            "start": 384690,
+            "end": 384810,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "humans",
+            "start": 384810,
+            "end": 385490,
+            "confidence": 0.90527344,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 386130,
+            "end": 386450,
+            "confidence": 0.9458008,
+            "speaker": null
+        },
+        {
+            "text": "many",
+            "start": 386450,
+            "end": 386770,
+            "confidence": 0.6308594,
+            "speaker": null
+        },
+        {
+            "text": "thanks",
+            "start": 388930,
+            "end": 389330,
+            "confidence": 0.9680176,
+            "speaker": null
+        },
+        {
+            "text": "everyone.",
+            "start": 389330,
+            "end": 389650,
+            "confidence": 0.9448242,
+            "speaker": null
+        }
+    ]
+}

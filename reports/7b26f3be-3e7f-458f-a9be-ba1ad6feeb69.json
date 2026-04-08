@@ -1,0 +1,28 @@
+{
+    "header": {
+        "meeting_title": "Introduction",
+        "date_time": "Not Specified",
+        "location": "Not Specified",
+        "attendees": [],
+        "absentees": []
+    },
+    "agenda": {
+        "purpose": "Introduction of Harsh",
+        "items": []
+    },
+    "discussion": {
+        "key_points": [],
+        "highlighted_points": []
+    },
+    "challenges": {
+        "deadlocks": [],
+        "roadblocks": []
+    },
+    "action_items": [],
+    "decisions": [],
+    "next_steps": {
+        "next_meeting": "Not Specified",
+        "adjournment_time": "Not Specified"
+    },
+    "transcript": "Harsh introduced himself as a BTech CSE student from Mari camps and university indoor. He is currently doing his internship at Infotech indoor as an AIML intern. He previously worked as a monster intern and is placed at Capgemin since July 2025."
+}

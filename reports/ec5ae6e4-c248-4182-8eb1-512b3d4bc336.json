@@ -1,0 +1,58 @@
+{
+    "header": {
+        "meeting_title": "Impact of AI in Negative and Positive Behavior",
+        "date_time": "",
+        "location": "",
+        "attendees": [
+            "John Doe",
+            "Jane Smith"
+        ],
+        "absentees": []
+    },
+    "agenda": {
+        "purpose": "Discussion on the impact of AI in negative and positive behavior",
+        "items": [
+            "Job displacement due to AI",
+            "Impact of AI on art and creativity",
+            "Safety benefits of AI in danger situations"
+        ]
+    },
+    "discussion": {
+        "key_points": [
+            "AI has many negative impacts on jobs and employment",
+            "AI can displace human workers in various industries",
+            "AI can improve safety in danger situations"
+        ],
+        "highlighted_points": [
+            "The impact of AI on art and creativity is a significant concern",
+            "The benefits of AI in safety situations outweigh the negative impacts"
+        ]
+    },
+    "challenges": {
+        "deadlocks": [],
+        "roadblocks": []
+    },
+    "action_items": [
+        {
+            "task": "Research the impact of AI on various industries",
+            "owner": "John Doe",
+            "deadline": "Next meeting",
+            "status": "Not started"
+        },
+        {
+            "task": "Explore ways to mitigate the negative impacts of AI",
+            "owner": "Jane Smith",
+            "deadline": "Next meeting",
+            "status": "Not started"
+        }
+    ],
+    "decisions": [
+        "The group will research the impact of AI on various industries",
+        "The group will explore ways to mitigate the negative impacts of AI"
+    ],
+    "next_steps": {
+        "next_meeting": "Date and time to be determined",
+        "adjournment_time": "15 minutes"
+    },
+    "transcript": "Foreign. I'm here and giving a short discussion about impact of AI in negative and positive behavior. AI has many negative impact as people jobs are has been going on going far away from them. Job displacement. Art and creativity has been going on going off because of this AI first impact is that in the danger situation where human works now it becomes safe because of robots doing tasks take a day. The idea go on completed. Thank you."
+}

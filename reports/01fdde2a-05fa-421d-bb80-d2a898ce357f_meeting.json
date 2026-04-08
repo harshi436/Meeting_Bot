@@ -1,0 +1,56 @@
+{
+    "header": {
+        "meeting_title": "Discussion on Artificial Intelligence",
+        "date_time": "Today",
+        "location": "Not specified",
+        "attendees": [
+            "Everyone"
+        ],
+        "absentees": []
+    },
+    "agenda": {
+        "purpose": "Discussing the advantages and disadvantages of artificial intelligence",
+        "items": [
+            "Major benefits and drawbacks of adopting AI in everyday life and businesses",
+            "Use cases for AI to help in life",
+            "Advantages of AI",
+            "Disadvantages of AI"
+        ]
+    },
+    "discussion": {
+        "key_points": [
+            "AI is a branch of computer science dedicated to creating computers and programs that can replicate human thinking",
+            "AI can learn from its past by analyzing complex data and improve its performance without human help",
+            "AI is available at all times and can work 24/7",
+            "AI can help prevent human errors and risks"
+        ],
+        "highlighted_points": [
+            "AI can help businesses achieve faster and more precise results",
+            "AI can provide unbiased decision making",
+            "AI can help companies produce more and provide a better customer experience"
+        ]
+    },
+    "challenges": {
+        "deadlocks": [
+            "Costly implementation of AI",
+            "Degradation of AI over time",
+            "No improvement with experience",
+            "Potential job loss for humans"
+        ],
+        "roadblocks": []
+    },
+    "action_items": [
+        {
+            "task": "Implement AI to streamline internal processes and customer-facing processes",
+            "owner": "Not specified",
+            "deadline": "Not specified",
+            "status": "Not started"
+        }
+    ],
+    "decisions": [],
+    "next_steps": {
+        "next_meeting": "Not specified",
+        "adjournment_time": "Not specified"
+    },
+    "transcript": "See above"
+}

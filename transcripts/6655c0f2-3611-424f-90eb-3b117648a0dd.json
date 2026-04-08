@@ -1,0 +1,567 @@
+{
+    "text": "Foreign. I'm here and giving a short discussion about impact of AI in negative and positive behavior. AI has many negative impact as people jobs are has been going on going far away from them. Job displacement. Art and creativity has been going on going off because of this AI first impact is that in the danger situation where human works now it becomes safe because of robots doing tasks take a day. The idea go on completed. Thank you.",
+    "language": null,
+    "confidence": 0.9203003,
+    "words": [
+        {
+            "text": "Foreign.",
+            "start": 240,
+            "end": 560,
+            "confidence": 0.7770996,
+            "speaker": null
+        },
+        {
+            "text": "I'm",
+            "start": 10800,
+            "end": 11280,
+            "confidence": 0.82128906,
+            "speaker": null
+        },
+        {
+            "text": "here",
+            "start": 11280,
+            "end": 11600,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 11840,
+            "end": 12240,
+            "confidence": 0.98779297,
+            "speaker": null
+        },
+        {
+            "text": "giving",
+            "start": 12400,
+            "end": 12880,
+            "confidence": 0.9777832,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 12880,
+            "end": 13280,
+            "confidence": 0.99609375,
+            "speaker": null
+        },
+        {
+            "text": "short",
+            "start": 13600,
+            "end": 14000,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "discussion",
+            "start": 14720,
+            "end": 15400,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "about",
+            "start": 15400,
+            "end": 15680,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "impact",
+            "start": 16000,
+            "end": 16399,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 16560,
+            "end": 16960,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 16960,
+            "end": 17600,
+            "confidence": 0.9963379,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 18400,
+            "end": 18800,
+            "confidence": 0.8125,
+            "speaker": null
+        },
+        {
+            "text": "negative",
+            "start": 19760,
+            "end": 20280,
+            "confidence": 0.9987793,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 20280,
+            "end": 20520,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "positive",
+            "start": 20520,
+            "end": 20960,
+            "confidence": 0.9980469,
+            "speaker": null
+        },
+        {
+            "text": "behavior.",
+            "start": 20960,
+            "end": 21600,
+            "confidence": 0.8847656,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 22080,
+            "end": 22560,
+            "confidence": 0.9753418,
+            "speaker": null
+        },
+        {
+            "text": "has",
+            "start": 22560,
+            "end": 22840,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "many",
+            "start": 22840,
+            "end": 23200,
+            "confidence": 0.9692383,
+            "speaker": null
+        },
+        {
+            "text": "negative",
+            "start": 23200,
+            "end": 23680,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "impact",
+            "start": 23680,
+            "end": 24000,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "as",
+            "start": 24400,
+            "end": 24800,
+            "confidence": 0.53027344,
+            "speaker": null
+        },
+        {
+            "text": "people",
+            "start": 24800,
+            "end": 25200,
+            "confidence": 0.9824219,
+            "speaker": null
+        },
+        {
+            "text": "jobs",
+            "start": 25200,
+            "end": 25660,
+            "confidence": 0.97924805,
+            "speaker": null
+        },
+        {
+            "text": "are",
+            "start": 25660,
+            "end": 25720,
+            "confidence": 0.24719238,
+            "speaker": null
+        },
+        {
+            "text": "has",
+            "start": 25790,
+            "end": 25910,
+            "confidence": 0.8779297,
+            "speaker": null
+        },
+        {
+            "text": "been",
+            "start": 25910,
+            "end": 26190,
+            "confidence": 0.99365234,
+            "speaker": null
+        },
+        {
+            "text": "going",
+            "start": 26350,
+            "end": 26710,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "on",
+            "start": 26710,
+            "end": 27030,
+            "confidence": 0.97802734,
+            "speaker": null
+        },
+        {
+            "text": "going",
+            "start": 27030,
+            "end": 27390,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "far",
+            "start": 27630,
+            "end": 27990,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "away",
+            "start": 27990,
+            "end": 28310,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "from",
+            "start": 28310,
+            "end": 28590,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "them.",
+            "start": 28590,
+            "end": 28910,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "Job",
+            "start": 29470,
+            "end": 29830,
+            "confidence": 0.3227539,
+            "speaker": null
+        },
+        {
+            "text": "displacement.",
+            "start": 29830,
+            "end": 30750,
+            "confidence": 0.8372803,
+            "speaker": null
+        },
+        {
+            "text": "Art",
+            "start": 35950,
+            "end": 36310,
+            "confidence": 0.9614258,
+            "speaker": null
+        },
+        {
+            "text": "and",
+            "start": 36310,
+            "end": 36590,
+            "confidence": 0.99658203,
+            "speaker": null
+        },
+        {
+            "text": "creativity",
+            "start": 36590,
+            "end": 37390,
+            "confidence": 0.8595378,
+            "speaker": null
+        },
+        {
+            "text": "has",
+            "start": 37390,
+            "end": 37590,
+            "confidence": 0.6640625,
+            "speaker": null
+        },
+        {
+            "text": "been",
+            "start": 37590,
+            "end": 37790,
+            "confidence": 0.99853516,
+            "speaker": null
+        },
+        {
+            "text": "going",
+            "start": 37790,
+            "end": 38070,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "on",
+            "start": 38070,
+            "end": 38430,
+            "confidence": 1.0,
+            "speaker": null
+        },
+        {
+            "text": "going",
+            "start": 38590,
+            "end": 38990,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "off",
+            "start": 39150,
+            "end": 39550,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "because",
+            "start": 39630,
+            "end": 39990,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 39990,
+            "end": 40270,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "this",
+            "start": 40270,
+            "end": 40590,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "AI",
+            "start": 40830,
+            "end": 41470,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "first",
+            "start": 42590,
+            "end": 42950,
+            "confidence": 0.9741211,
+            "speaker": null
+        },
+        {
+            "text": "impact",
+            "start": 42950,
+            "end": 43310,
+            "confidence": 0.35864258,
+            "speaker": null
+        },
+        {
+            "text": "is",
+            "start": 43390,
+            "end": 43710,
+            "confidence": 0.9951172,
+            "speaker": null
+        },
+        {
+            "text": "that",
+            "start": 43710,
+            "end": 44030,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "in",
+            "start": 44830,
+            "end": 45070,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "the",
+            "start": 45070,
+            "end": 45190,
+            "confidence": 0.81689453,
+            "speaker": null
+        },
+        {
+            "text": "danger",
+            "start": 45190,
+            "end": 45590,
+            "confidence": 0.87923175,
+            "speaker": null
+        },
+        {
+            "text": "situation",
+            "start": 45590,
+            "end": 45950,
+            "confidence": 0.8791504,
+            "speaker": null
+        },
+        {
+            "text": "where",
+            "start": 45950,
+            "end": 46190,
+            "confidence": 0.99902344,
+            "speaker": null
+        },
+        {
+            "text": "human",
+            "start": 46190,
+            "end": 46510,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "works",
+            "start": 46510,
+            "end": 47150,
+            "confidence": 0.90771484,
+            "speaker": null
+        },
+        {
+            "text": "now",
+            "start": 48510,
+            "end": 48870,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "it",
+            "start": 48870,
+            "end": 49110,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "becomes",
+            "start": 49110,
+            "end": 49510,
+            "confidence": 0.99438477,
+            "speaker": null
+        },
+        {
+            "text": "safe",
+            "start": 49510,
+            "end": 49990,
+            "confidence": 0.99731445,
+            "speaker": null
+        },
+        {
+            "text": "because",
+            "start": 49990,
+            "end": 50270,
+            "confidence": 0.99560547,
+            "speaker": null
+        },
+        {
+            "text": "of",
+            "start": 50270,
+            "end": 50470,
+            "confidence": 0.9995117,
+            "speaker": null
+        },
+        {
+            "text": "robots",
+            "start": 50470,
+            "end": 51070,
+            "confidence": 0.8929036,
+            "speaker": null
+        },
+        {
+            "text": "doing",
+            "start": 53310,
+            "end": 53710,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "tasks",
+            "start": 54190,
+            "end": 54830,
+            "confidence": 0.8507487,
+            "speaker": null
+        },
+        {
+            "text": "take",
+            "start": 55390,
+            "end": 55710,
+            "confidence": 0.9975586,
+            "speaker": null
+        },
+        {
+            "text": "a",
+            "start": 55710,
+            "end": 55950,
+            "confidence": 0.9941406,
+            "speaker": null
+        },
+        {
+            "text": "day.",
+            "start": 55950,
+            "end": 56270,
+            "confidence": 0.95751953,
+            "speaker": null
+        },
+        {
+            "text": "The",
+            "start": 56970,
+            "end": 57130,
+            "confidence": 0.82373047,
+            "speaker": null
+        },
+        {
+            "text": "idea",
+            "start": 57130,
+            "end": 57530,
+            "confidence": 0.88720703,
+            "speaker": null
+        },
+        {
+            "text": "go",
+            "start": 57530,
+            "end": 57770,
+            "confidence": 0.62158203,
+            "speaker": null
+        },
+        {
+            "text": "on",
+            "start": 57770,
+            "end": 58170,
+            "confidence": 0.98535156,
+            "speaker": null
+        },
+        {
+            "text": "completed.",
+            "start": 58410,
+            "end": 59530,
+            "confidence": 0.44702148,
+            "speaker": null
+        },
+        {
+            "text": "Thank",
+            "start": 59930,
+            "end": 60290,
+            "confidence": 0.99975586,
+            "speaker": null
+        },
+        {
+            "text": "you.",
+            "start": 60290,
+            "end": 60570,
+            "confidence": 0.9980469,
+            "speaker": null
+        }
+    ]
+}
